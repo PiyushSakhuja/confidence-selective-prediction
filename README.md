@@ -2,7 +2,7 @@
 
 > **Research project:** Evaluating whether confidence-based abstention remains reliable when the input distribution changes.
 
-**Paper / preprint:** [Add paper link here](https://drive.google.com/file/d/15eqZ4Lb6EUCTW3uSkcw_JqBhvAfRYSZB/view?usp=sharing)  
+**Paper / preprint:** [ paper link ](https://drive.google.com/file/d/15eqZ4Lb6EUCTW3uSkcw_JqBhvAfRYSZB/view?usp=sharing)  
 **Authors:** [Add author names]  
 **Dataset:** CIFAR-10  
 **Framework:** PyTorch
